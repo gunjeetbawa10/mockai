@@ -1,37 +1,51 @@
 {
   "name": "mockai",
-  "version": "1.0.0",
-  "description": "Instant AI-powered local API mock server",
+  "version": "2.0.0",
+  "description": "Instant AI powered local API mock server with stateful CRUD, dashboard, and MCP",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "mockai": "dist/index.js"
+    "mockai": "dist/index.js",
+    "mockai-mcp": "dist/mcp-server.js"
   },
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "tsc",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "mcp": "node dist/mcp-server.js",
+    "test": "tsx scripts/smoke-test.ts",
+    "test:live": "tsx scripts/smoke-test.ts --live"
   },
   "keywords": [
     "mock",
     "api",
     "gemini",
     "cli",
-    "express"
+    "express",
+    "openapi",
+    "mcp"
   ],
   "license": "MIT",
   "engines": {
     "node": ">=18"
   },
   "dependencies": {
+    "@faker-js/faker": "^9.9.0",
     "@google/genai": "^1.30.0",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
     "boxen": "^8.0.1",
+    "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
+    "ora": "^8.2.0",
     "picocolors": "^1.1.1",
-    "prompts": "^2.4.2"
+    "prompts": "^2.4.2",
+    "yaml": "^2.7.1"
   },
   "devDependencies": {
+    "@types/cors": "^2.8.17",
     "@types/express": "^5.0.0",
     "@types/node": "^22.10.2",
     "@types/prompts": "^2.4.9",
