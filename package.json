@@ -1,0 +1,41 @@
+{
+  "name": "mockai",
+  "version": "1.0.0",
+  "description": "Instant AI-powered local API mock server",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mockai": "dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mock",
+    "api",
+    "gemini",
+    "cli",
+    "express"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "boxen": "^8.0.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "picocolors": "^1.1.1",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.2",
+    "@types/prompts": "^2.4.9",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
